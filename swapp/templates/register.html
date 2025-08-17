@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        background-color: bisque;
+        margin: 0px;
+    }
+    .formm{
+        padding: 20px;
+        border: 2px solid;
+        border-radius: 20px;
+        margin: 100px;
+        background-color: rgb(212, 151, 77);
+    }
+    #field{
+        background-color: antiquewhite;
+    }
+</style>
+<body>
+    <div class="formm">
+        <center><h2>REGISTER</h2></center>
+    <form action="" method="post">
+        {% csrf_token %}
+        <input type="text" id="field" name="namee" placeholder="name"><br><br>
+        <input type="Email" id="field" name="email" placeholder="email"><br><br>
+        <input type="password" id="field" name="password" placeholder="password"><br><br>
+        <input type="password" id="field" name="confpassword" placeholder="confirm password"><br><br>
+        <input type="text" name="place" id="field" placeholder="place"><br><br>
+        <input type="number" name="phone" id="field" placeholder="mobile number"><br><br>
+
+        <center> <input type="submit" value="REGISTER"></center>
+        <p>Already registered?<a href="{% url 'user_login' %}">Login</a></p>
+
+    </form>
+    </div>
+</body>
+</html>

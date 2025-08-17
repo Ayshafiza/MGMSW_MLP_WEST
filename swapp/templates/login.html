@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        background-color: bisque;
+        margin: 0px;
+    }
+    .formm{
+        padding: 20px;
+        border: 2px solid;
+        border-radius: 20px;
+        margin: 100px;
+        background-color: rgb(241, 226, 207);
+        
+    }
+    #field{
+        background-color: antiquewhite;
+    }
+    .btn{
+        color: black;
+        background-color:bisque;
+        display: inline-block;
+        border-radius: 4px;
+        
+    }
+    a{
+        text-decoration: none;
+    }
+</style>
+<body>
+    <div class="formm">
+        <center><h2>LOGIN</h2></center>
+    <form action="" method="post">
+        {% csrf_token %}
+        <input type="text" id="field" name="namee" placeholder="name"><br><br>
+        <input type="password" id="field" name="password" placeholder="password"><br><br>
+        <center> <input type="submit" class="btn" value="LOGIN"></center>
+        <p>Not registered? <a href="{% url 'register' %}">Register</a></p>
+
+    </form>
+    </div>
+</body>
+</html>
